@@ -1,0 +1,14 @@
+{
+  "name": "smart-city-air-quality-monitoring-system",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI-enabled IoT-based smart city air quality monitoring system (Part 1 - local simulation prototype)",
+  "scripts": {
+    "install:all": "py -m pip install -r requirements.txt && npm --prefix frontend install",
+    "backend": "py -m uvicorn backend.app.main:app --reload --port 8000",
+    "sim": "py -m simulation.runner",
+    "frontend": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "test": "py -m pytest tests -q"
+  }
+}

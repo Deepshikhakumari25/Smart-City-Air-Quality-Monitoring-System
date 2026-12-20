@@ -1,0 +1,18 @@
+-- Air Quality Monitoring System - database schema reference
+-- Actual tables are created by SQLAlchemy (Base.metadata.create_all) at
+-- backend startup for SQLite dev; use Alembic for PostgreSQL migrations.
+--
+-- devices:    id, device_id (AIR-001..005), name, zone, lat, lon,
+--             online, last_seen, firmware_version, led_state, buzzer,
+--             scenario, created_at
+-- readings:   id, device_id FK, device_code, timestamp, iso_timestamp,
+--             simulation, available, pm1_0, pm2_5, pm10, temperature_c,
+--             humidity_pct, gas_proxy, aqi_proxy, co_ppm, co2_ppm,
+--             aqi, aqi_category, aqi_label, raw_json
+--             INDEX (device_code, timestamp)
+-- alerts:     id, device_id FK, device_code, metric, severity, value,
+--             threshold, message, status, dedup_key, created_at,
+--             last_seen, resolved_at
+-- calibrations: id, device_id FK, device_code, sensor, reference_value,
+--             simulated_value, offset, before_aqi, after_aqi, notes,
+--             created_at

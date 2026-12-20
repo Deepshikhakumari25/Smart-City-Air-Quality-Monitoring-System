@@ -1,8 +1,29 @@
 # AI-Enabled IoT-Based Smart City Air Quality & Pollution Monitoring System
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+**Repository:** https://github.com/Deepshikhakumari25/Smart-City-Air-Quality-Monitoring-System
+
 > **Part 1 — Local Simulation Prototype.** Every sensor reading in this project is
 > **simulated** (`"simulation": true` on every payload). No physical measurements
 > are taken and no regulatory air-quality certification is claimed.
+> Tagline: *Simulate. Monitor. Analyze. Predict.*
+
+## Problem Statement
+
+Cities need granular, real-time air-quality insight, but certified monitoring
+networks are expensive and sparse. Low-cost IoT sensors drift, fail and need
+field calibration — making raw deployments unreliable without a full
+simulation → telemetry → analytics → alerting pipeline to design and validate
+first.
+
+## Objectives
+
+- Simulate a five-node virtual ESP32 fleet with realistic sensor behaviour.
+- Move telemetry over **real MQTT** into a persistent backend.
+- Compute honest CPCB-method AQI *estimates* (never regulatory claims).
+- Provide smart alerting, calibration records, analytics and ML forecasting.
+- Deliver a professional, responsive dashboard for operators and citizens.
 
 ## Overview
 
@@ -61,15 +82,30 @@ See `docs/architecture.md` for details.
 
 ## Screenshots
 
-Real captures from the running system (see `screenshots/`):
+All captures are real, taken from the running application (`1440×900` desktop,
+`390×844` mobile). Originals live alongside numbered evidence copies.
 
-| Dashboard | Live Monitoring | City Map | Sensor Details |
-|---|---|---|---|
-| ![overview](screenshots/dashboard/overview.png) | ![live](screenshots/dashboard/live-monitoring.png) | ![map](screenshots/dashboard/city-map.png) | ![sensor](screenshots/dashboard/sensor-details.png) |
+**Main dashboard & live views**
 
-| AQI Analytics | Alerts | Circuit | Enclosure |
+| Dashboard | Live Monitoring | Sensor Details | City Map |
 |---|---|---|---|
-| ![aqi](screenshots/analytics/aqi-analytics.png) | ![alerts](screenshots/alerts/alert-center.png) | ![circuit](screenshots/simulation/circuit-simulator.png) | ![enclosure](screenshots/simulation/enclosure.png) |
+| ![overview](screenshots/dashboard/01-main-dashboard.png) | ![live](screenshots/dashboard/02-live-air-quality.png) | ![sensor](screenshots/dashboard/03-pm25-pm10-monitoring.png) | ![map](screenshots/dashboard/04-smart-city-map.png) |
+
+**Analytics & alerts**
+
+| Station Comparison | Historical Trends | Forecast | Alert Center |
+|---|---|---|---|
+| ![stations](screenshots/dashboard/05-station-comparison.png) | ![history](screenshots/dashboard/06-historical-analytics.png) | ![forecast](screenshots/dashboard/07-pollution-forecast.png) | ![alerts](screenshots/dashboard/09-alert-center.png) |
+
+**Virtual simulation evidence**
+
+| Virtual ESP32 Circuit | Five Nodes | MQTT + JSON Payload | Failure & Recovery |
+|---|---|---|---|
+| ![circuit](screenshots/simulation/02-virtual-circuit.png) | ![nodes](screenshots/simulation/07-five-virtual-nodes.png) | ![mqtt](screenshots/simulation/05-mqtt-communication.png) | ![failure](screenshots/simulation/09-sensor-failure-recovery.png) |
+
+| Pin Mapping | Enclosure | Calibration | Citizen Dashboard |
+|---|---|---|---|
+| ![pins](screenshots/simulation/03-sensor-pin-mapping.png) | ![enclosure](screenshots/simulation/11-virtual-enclosure.png) | ![cal](screenshots/simulation/12-calibration-interface.png) | ![citizen](screenshots/dashboard/10-citizen-dashboard.png) |
 
 ## Installation
 

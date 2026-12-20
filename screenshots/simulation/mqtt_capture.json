@@ -1,0 +1,1177 @@
+{
+  "broker": "embedded amqtt @ localhost:1883",
+  "captured_messages": 20,
+  "duration_s": 15.0,
+  "messages": [
+    {
+      "topic": "airquality/AIR-001/data",
+      "payload": {
+        "device_id": "AIR-001",
+        "name": "Residential Zone",
+        "zone": "residential",
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "type": "data",
+        "simulation": true,
+        "scenario": "clean_air",
+        "available": true,
+        "timestamp": 1797762160.345557,
+        "iso_timestamp": "2026-12-20T10:22:40.345562+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 384,
+          "gas_proxy": 56.4,
+          "aqi_proxy": 50,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 5.7,
+          "pm2_5": 9.9,
+          "pm10": 18.3,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 21.7,
+          "humidity_pct": 71.4
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 1.4,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 486.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-001",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762160.3455937
+        },
+        "message_id": "bbc92282-9768-4bd8-96f4-920bff4149f5"
+      },
+      "captured_at": 1797762160.349029
+    },
+    {
+      "topic": "airquality/AIR-002/data",
+      "payload": {
+        "device_id": "AIR-002",
+        "name": "Industrial Zone",
+        "zone": "industrial",
+        "latitude": 28.6358,
+        "longitude": 77.2245,
+        "type": "data",
+        "simulation": true,
+        "scenario": "industrial_pollution",
+        "available": true,
+        "timestamp": 1797762160.3478475,
+        "iso_timestamp": "2026-12-20T10:22:40.347851+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 4095,
+          "gas_proxy": 836.5,
+          "aqi_proxy": 500,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 76.9,
+          "pm2_5": 124.1,
+          "pm10": 225.2,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 27.2,
+          "humidity_pct": 74.0
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 9.4,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 840.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-002",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762160.3478765
+        },
+        "message_id": "1026f610-cdd6-49fc-94eb-efb3905a8b4e"
+      },
+      "captured_at": 1797762160.3528123
+    },
+    {
+      "topic": "airquality/AIR-003/data",
+      "payload": {
+        "device_id": "AIR-003",
+        "name": "Traffic Junction",
+        "zone": "traffic",
+        "latitude": 28.6315,
+        "longitude": 77.2167,
+        "type": "data",
+        "simulation": true,
+        "scenario": "traffic_pollution",
+        "available": true,
+        "timestamp": 1797762160.3519592,
+        "iso_timestamp": "2026-12-20T10:22:40.351963+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 3301,
+          "gas_proxy": 483.7,
+          "aqi_proxy": 435,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 59.8,
+          "pm2_5": 86.4,
+          "pm10": 156.4,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 25.0,
+          "humidity_pct": 71.5
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 15.2,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 1401.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-003",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762160.3520813
+        },
+        "message_id": "9a6df881-fe54-4671-ae63-2f056c885ba5"
+      },
+      "captured_at": 1797762160.3557775
+    },
+    {
+      "topic": "airquality/AIR-004/data",
+      "payload": {
+        "device_id": "AIR-004",
+        "name": "School Zone",
+        "zone": "school",
+        "latitude": 28.608,
+        "longitude": 77.201,
+        "type": "data",
+        "simulation": true,
+        "scenario": "moderate_pollution",
+        "available": true,
+        "timestamp": 1797762160.354796,
+        "iso_timestamp": "2026-12-20T10:22:40.354800+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 1419,
+          "gas_proxy": 208.0,
+          "aqi_proxy": 187,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 30.2,
+          "pm2_5": 40.8,
+          "pm10": 74.0,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 23.2,
+          "humidity_pct": 73.6
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 3.3,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 737.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-004",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762160.3548281
+        },
+        "message_id": "38e056fd-4134-4d21-b0d5-a604c1597a7a"
+      },
+      "captured_at": 1797762160.3582335
+    },
+    {
+      "topic": "airquality/AIR-005/data",
+      "payload": {
+        "device_id": "AIR-005",
+        "name": "Green Zone",
+        "zone": "green",
+        "latitude": 28.62,
+        "longitude": 77.19,
+        "type": "data",
+        "simulation": true,
+        "scenario": "clean_air",
+        "available": true,
+        "timestamp": 1797762160.35757,
+        "iso_timestamp": "2026-12-20T10:22:40.357573+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 341,
+          "gas_proxy": 50.0,
+          "aqi_proxy": 45,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 4.2,
+          "pm2_5": 6.1,
+          "pm10": 12.9,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 20.3,
+          "humidity_pct": 73.8
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 1.3,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 410.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-005",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762160.3575892
+        },
+        "message_id": "f4a2a96c-ff87-4d41-96ac-80e7bd77883d"
+      },
+      "captured_at": 1797762160.3617995
+    },
+    {
+      "topic": "airquality/AIR-001/data",
+      "payload": {
+        "device_id": "AIR-001",
+        "name": "Residential Zone",
+        "zone": "residential",
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "type": "data",
+        "simulation": true,
+        "scenario": "clean_air",
+        "available": true,
+        "timestamp": 1797762165.3613093,
+        "iso_timestamp": "2026-12-20T10:22:45.361315+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 382,
+          "gas_proxy": 56.0,
+          "aqi_proxy": 50,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 6.3,
+          "pm2_5": 9.7,
+          "pm10": 19.2,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 22.2,
+          "humidity_pct": 73.2
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 1.7,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 454.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-001",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762165.361351
+        },
+        "message_id": "f7e05b27-c4bc-4dfb-ad56-d5d1ed52de6d"
+      },
+      "captured_at": 1797762165.3643434
+    },
+    {
+      "topic": "airquality/AIR-002/data",
+      "payload": {
+        "device_id": "AIR-002",
+        "name": "Industrial Zone",
+        "zone": "industrial",
+        "latitude": 28.6358,
+        "longitude": 77.2245,
+        "type": "data",
+        "simulation": true,
+        "scenario": "industrial_pollution",
+        "available": true,
+        "timestamp": 1797762165.3634825,
+        "iso_timestamp": "2026-12-20T10:22:45.363486+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 4095,
+          "gas_proxy": 835.1,
+          "aqi_proxy": 500,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 85.6,
+          "pm2_5": 122.6,
+          "pm10": 222.1,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 27.3,
+          "humidity_pct": 74.3
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 8.9,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 811.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-002",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762165.3635128
+        },
+        "message_id": "2f49c0fe-2ba9-4e66-8746-dfe5491b37ef"
+      },
+      "captured_at": 1797762165.3667102
+    },
+    {
+      "topic": "airquality/AIR-003/data",
+      "payload": {
+        "device_id": "AIR-003",
+        "name": "Traffic Junction",
+        "zone": "traffic",
+        "latitude": 28.6315,
+        "longitude": 77.2167,
+        "type": "data",
+        "simulation": true,
+        "scenario": "traffic_pollution",
+        "available": true,
+        "timestamp": 1797762165.3654613,
+        "iso_timestamp": "2026-12-20T10:22:45.365470+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 3345,
+          "gas_proxy": 490.2,
+          "aqi_proxy": 441,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 61.2,
+          "pm2_5": 84.9,
+          "pm10": 154.3,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 25.6,
+          "humidity_pct": 74.6
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 14.8,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 1417.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-003",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762165.3654935
+        },
+        "message_id": "c1938fae-9e7c-4f15-acb8-cfff429adeb1"
+      },
+      "captured_at": 1797762165.3740883
+    },
+    {
+      "topic": "airquality/AIR-004/data",
+      "payload": {
+        "device_id": "AIR-004",
+        "name": "School Zone",
+        "zone": "school",
+        "latitude": 28.608,
+        "longitude": 77.201,
+        "type": "data",
+        "simulation": true,
+        "scenario": "moderate_pollution",
+        "available": true,
+        "timestamp": 1797762165.3706012,
+        "iso_timestamp": "2026-12-20T10:22:45.370605+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 1504,
+          "gas_proxy": 220.4,
+          "aqi_proxy": 198,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 29.6,
+          "pm2_5": 40.8,
+          "pm10": 75.9,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 23.5,
+          "humidity_pct": 71.0
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 3.5,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 738.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-004",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762165.3706346
+        },
+        "message_id": "99f0d5ea-c7f1-4054-9b07-3a2e3325f001"
+      },
+      "captured_at": 1797762165.3758183
+    },
+    {
+      "topic": "airquality/AIR-005/data",
+      "payload": {
+        "device_id": "AIR-005",
+        "name": "Green Zone",
+        "zone": "green",
+        "latitude": 28.62,
+        "longitude": 77.19,
+        "type": "data",
+        "simulation": true,
+        "scenario": "clean_air",
+        "available": true,
+        "timestamp": 1797762165.374614,
+        "iso_timestamp": "2026-12-20T10:22:45.374617+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 346,
+          "gas_proxy": 50.8,
+          "aqi_proxy": 45,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 3.7,
+          "pm2_5": 6.2,
+          "pm10": 11.6,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 21.4,
+          "humidity_pct": 72.1
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 1.3,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 391.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-005",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762165.3746421
+        },
+        "message_id": "2d3f4ae6-7501-4d92-95f6-068adcb3e72b"
+      },
+      "captured_at": 1797762165.3802335
+    },
+    {
+      "topic": "airquality/AIR-001/data",
+      "payload": {
+        "device_id": "AIR-001",
+        "name": "Residential Zone",
+        "zone": "residential",
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "type": "data",
+        "simulation": true,
+        "scenario": "clean_air",
+        "available": true,
+        "timestamp": 1797762170.3791826,
+        "iso_timestamp": "2026-12-20T10:22:50.379188+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 376,
+          "gas_proxy": 55.1,
+          "aqi_proxy": 49,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 5.9,
+          "pm2_5": 10.3,
+          "pm10": 22.3,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 22.4,
+          "humidity_pct": 76.0
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 1.6,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 410.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-001",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762170.3792214
+        },
+        "message_id": "18eb59a3-d656-4ab3-bdcb-bae553c28bde"
+      },
+      "captured_at": 1797762170.3824089
+    },
+    {
+      "topic": "airquality/AIR-001/status",
+      "payload": {
+        "device_id": "AIR-001",
+        "type": "heartbeat",
+        "uptime_s": 3427.3,
+        "rssi_dbm": -54,
+        "firmware": "virtual-esp32-firmware/1.0",
+        "simulation": true,
+        "timestamp": 1797762170.3814657,
+        "name": "Residential Zone",
+        "zone": "residential",
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "scenario": "clean_air",
+        "led_state": {
+          "green": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "buzzer": false
+      },
+      "captured_at": 1797762170.3844671
+    },
+    {
+      "topic": "airquality/AIR-002/data",
+      "payload": {
+        "device_id": "AIR-002",
+        "name": "Industrial Zone",
+        "zone": "industrial",
+        "latitude": 28.6358,
+        "longitude": 77.2245,
+        "type": "data",
+        "simulation": true,
+        "scenario": "industrial_pollution",
+        "available": true,
+        "timestamp": 1797762170.3832207,
+        "iso_timestamp": "2026-12-20T10:22:50.383223+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 4095,
+          "gas_proxy": 834.4,
+          "aqi_proxy": 500,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 75.8,
+          "pm2_5": 125.1,
+          "pm10": 226.9,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 27.2,
+          "humidity_pct": 72.2
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 8.2,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 823.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-002",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762170.383247
+        },
+        "message_id": "5551047c-37d3-49b6-8f31-9e72ff151107"
+      },
+      "captured_at": 1797762170.3896744
+    },
+    {
+      "topic": "airquality/AIR-002/status",
+      "payload": {
+        "device_id": "AIR-002",
+        "type": "heartbeat",
+        "uptime_s": 3427.3,
+        "rssi_dbm": -54,
+        "firmware": "virtual-esp32-firmware/1.0",
+        "simulation": true,
+        "timestamp": 1797762170.3852415,
+        "name": "Industrial Zone",
+        "zone": "industrial",
+        "latitude": 28.6358,
+        "longitude": 77.2245,
+        "scenario": "industrial_pollution",
+        "led_state": {
+          "green": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "buzzer": false
+      },
+      "captured_at": 1797762170.394061
+    },
+    {
+      "topic": "airquality/AIR-003/data",
+      "payload": {
+        "device_id": "AIR-003",
+        "name": "Traffic Junction",
+        "zone": "traffic",
+        "latitude": 28.6315,
+        "longitude": 77.2167,
+        "type": "data",
+        "simulation": true,
+        "scenario": "traffic_pollution",
+        "available": true,
+        "timestamp": 1797762170.3903773,
+        "iso_timestamp": "2026-12-20T10:22:50.390380+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 3326,
+          "gas_proxy": 487.4,
+          "aqi_proxy": 438,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 47.6,
+          "pm2_5": 84.8,
+          "pm10": 155.3,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 25.9,
+          "humidity_pct": 73.4
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 15.0,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 1362.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-003",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762170.3904057
+        },
+        "message_id": "81e9651e-4b5f-4558-b1da-b18bbfe13490"
+      },
+      "captured_at": 1797762170.4000628
+    },
+    {
+      "topic": "airquality/AIR-003/status",
+      "payload": {
+        "device_id": "AIR-003",
+        "type": "heartbeat",
+        "uptime_s": 3427.3,
+        "rssi_dbm": -54,
+        "firmware": "virtual-esp32-firmware/1.0",
+        "simulation": true,
+        "timestamp": 1797762170.3946033,
+        "name": "Traffic Junction",
+        "zone": "traffic",
+        "latitude": 28.6315,
+        "longitude": 77.2167,
+        "scenario": "traffic_pollution",
+        "led_state": {
+          "green": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "buzzer": false
+      },
+      "captured_at": 1797762170.402031
+    },
+    {
+      "topic": "airquality/AIR-004/data",
+      "payload": {
+        "device_id": "AIR-004",
+        "name": "School Zone",
+        "zone": "school",
+        "latitude": 28.608,
+        "longitude": 77.201,
+        "type": "data",
+        "simulation": true,
+        "scenario": "moderate_pollution",
+        "available": true,
+        "timestamp": 1797762170.399463,
+        "iso_timestamp": "2026-12-20T10:22:50.399466+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 1440,
+          "gas_proxy": 211.1,
+          "aqi_proxy": 189,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 26.5,
+          "pm2_5": 41.6,
+          "pm10": 77.6,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 22.9,
+          "humidity_pct": 75.8
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 2.6,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 683.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-004",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762170.3994892
+        },
+        "message_id": "3a4817d4-4b6d-4781-887f-96c071fc448c"
+      },
+      "captured_at": 1797762170.4045403
+    },
+    {
+      "topic": "airquality/AIR-004/status",
+      "payload": {
+        "device_id": "AIR-004",
+        "type": "heartbeat",
+        "uptime_s": 3427.3,
+        "rssi_dbm": -54,
+        "firmware": "virtual-esp32-firmware/1.0",
+        "simulation": true,
+        "timestamp": 1797762170.4017131,
+        "name": "School Zone",
+        "zone": "school",
+        "latitude": 28.608,
+        "longitude": 77.201,
+        "scenario": "moderate_pollution",
+        "led_state": {
+          "green": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "buzzer": false
+      },
+      "captured_at": 1797762170.408612
+    },
+    {
+      "topic": "airquality/AIR-005/data",
+      "payload": {
+        "device_id": "AIR-005",
+        "name": "Green Zone",
+        "zone": "green",
+        "latitude": 28.62,
+        "longitude": 77.19,
+        "type": "data",
+        "simulation": true,
+        "scenario": "clean_air",
+        "available": true,
+        "timestamp": 1797762170.4051952,
+        "iso_timestamp": "2026-12-20T10:22:50.405198+00:00",
+        "sample_interval_s": 5.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 363,
+          "gas_proxy": 53.3,
+          "aqi_proxy": 47,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 5.2,
+          "pm2_5": 8.1,
+          "pm10": 16.0,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 21.3,
+          "humidity_pct": 74.0
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 0.4,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 449.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-005",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762170.4052198
+        },
+        "message_id": "715a0a99-a95d-4043-95bb-a9a982d3ad4a"
+      },
+      "captured_at": 1797762170.4118845
+    },
+    {
+      "topic": "airquality/AIR-005/status",
+      "payload": {
+        "device_id": "AIR-005",
+        "type": "heartbeat",
+        "uptime_s": 3427.3,
+        "rssi_dbm": -54,
+        "firmware": "virtual-esp32-firmware/1.0",
+        "simulation": true,
+        "timestamp": 1797762170.4075863,
+        "name": "Green Zone",
+        "zone": "green",
+        "latitude": 28.62,
+        "longitude": 77.19,
+        "scenario": "clean_air",
+        "led_state": {
+          "green": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        "buzzer": false
+      },
+      "captured_at": 1797762170.4133909
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  backend-tests:
+    name: Backend tests (pytest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Compile check (lint)
+        run: python -m compileall -q backend simulation analytics ml tests
+      - name: Run tests
+        # E2E tests self-skip when no backend is running on :8000
+        run: python -m pytest tests -q
+      - name: Upload test DB artefact note
+        if: always()
+        run: echo "Tests completed - see pytest output above"
+
+  frontend-build:
+    name: Frontend build (esbuild-wasm + Tailwind)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install frontend dependencies
+        run: npm --prefix frontend ci
+      - name: Build frontend
+        run: npm --prefix frontend run build
+      - name: Verify build output
+        run: test -f frontend/dist/index.html && test -f frontend/dist/assets/main.js

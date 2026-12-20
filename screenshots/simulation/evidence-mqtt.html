@@ -1,0 +1,91 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+body{margin:0;background:#0b1220;color:#e2e8f0;font-family:'Segoe UI',system-ui,sans-serif;padding:28px}
+h1{font-size:22px;color:#34d399;margin:0 0 4px}
+.sub{color:#94a3b8;font-size:13px;margin-bottom:18px}
+.card{background:#111a2e;border:1px solid #1e293b;border-radius:12px;padding:16px;margin-bottom:14px}
+.tag{display:inline-block;background:#064e3b;color:#6ee7b7;border:1px solid #065f46;border-radius:999px;padding:2px 10px;font-size:11px;font-family:monospace;margin:2px}
+pre{background:#0a0f1e;border:1px solid #1e293b;border-radius:8px;padding:12px;font-size:11px;overflow:auto;max-height:420px;color:#a5f3fc}
+table{border-collapse:collapse;width:100%;font-size:12px}
+td,th{padding:6px 8px;border-bottom:1px solid #1e293b;text-align:left}
+th{color:#94a3b8;font-weight:600}
+.ok{color:#34d399}.bad{color:#f87171}.warn{color:#fbbf24}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+</style></head><body>
+<h1>MQTT Communication — Live Broker Capture</h1><div class="sub">Real messages captured from airquality/# on the embedded amqtt broker</div>
+
+<div class="card"><b>Broker:</b> embedded amqtt @ localhost:1883<br>
+<b>Captured:</b> 20 real MQTT messages in
+15.0s — 15 data + 5 status</div>
+<div class="card"><b>Active topics observed:</b><br><span class="tag">airquality/AIR-001/data</span><span class="tag">airquality/AIR-001/status</span><span class="tag">airquality/AIR-002/data</span><span class="tag">airquality/AIR-002/status</span><span class="tag">airquality/AIR-003/data</span><span class="tag">airquality/AIR-003/status</span><span class="tag">airquality/AIR-004/data</span><span class="tag">airquality/AIR-004/status</span><span class="tag">airquality/AIR-005/data</span><span class="tag">airquality/AIR-005/status</span></div>
+<div class="grid">
+<div class="card"><b>Message log (topic · device · type · simulation)</b>
+<table><tr><th>Topic</th><th>Device</th><th>Type</th><th>Sim</th></tr><tr><td class='ok'>airquality/AIR-001/data</td><td>AIR-001</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-002/data</td><td>AIR-002</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-003/data</td><td>AIR-003</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-004/data</td><td>AIR-004</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-005/data</td><td>AIR-005</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-001/data</td><td>AIR-001</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-002/data</td><td>AIR-002</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-003/data</td><td>AIR-003</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-004/data</td><td>AIR-004</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-005/data</td><td>AIR-005</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-001/data</td><td>AIR-001</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-001/status</td><td>AIR-001</td><td>heartbeat</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-002/data</td><td>AIR-002</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-002/status</td><td>AIR-002</td><td>heartbeat</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-003/data</td><td>AIR-003</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-003/status</td><td>AIR-003</td><td>heartbeat</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-004/data</td><td>AIR-004</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-004/status</td><td>AIR-004</td><td>heartbeat</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-005/data</td><td>AIR-005</td><td>data</td><td>yes</td></tr><tr><td class='ok'>airquality/AIR-005/status</td><td>AIR-005</td><td>heartbeat</td><td>yes</td></tr></table></div>
+<div class="card"><b>Raw JSON payload — airquality/AIR-001/data</b>
+<pre>{
+  &quot;device_id&quot;: &quot;AIR-001&quot;,
+  &quot;name&quot;: &quot;Residential Zone&quot;,
+  &quot;zone&quot;: &quot;residential&quot;,
+  &quot;latitude&quot;: 28.6139,
+  &quot;longitude&quot;: 77.209,
+  &quot;type&quot;: &quot;data&quot;,
+  &quot;simulation&quot;: true,
+  &quot;scenario&quot;: &quot;clean_air&quot;,
+  &quot;available&quot;: true,
+  &quot;timestamp&quot;: 1797762160.345557,
+  &quot;iso_timestamp&quot;: &quot;2026-12-20T10:22:40.345562+00:00&quot;,
+  &quot;sample_interval_s&quot;: 5.0,
+  &quot;mq135&quot;: {
+    &quot;available&quot;: true,
+    &quot;simulation&quot;: true,
+    &quot;pin&quot;: &quot;GPIO34&quot;,
+    &quot;pin_name&quot;: &quot;MQ135_AO&quot;,
+    &quot;raw_adc&quot;: 384,
+    &quot;gas_proxy&quot;: 56.4,
+    &quot;aqi_proxy&quot;: 50,
+    &quot;unit&quot;: &quot;ppb_proxy&quot;
+  },
+  &quot;pms5003&quot;: {
+    &quot;available&quot;: true,
+    &quot;simulation&quot;: true,
+    &quot;interface&quot;: &quot;UART&quot;,
+    &quot;rx_pin&quot;: &quot;GPIO16&quot;,
+    &quot;tx_pin&quot;: &quot;GPIO17&quot;,
+    &quot;pm1_0&quot;: 5.7,
+    &quot;pm2_5&quot;: 9.9,
+    &quot;pm10&quot;: 18.3,
+    &quot;unit&quot;: &quot;ug/m3&quot;
+  },
+  &quot;dht22&quot;: {
+    &quot;available&quot;: true,
+    &quot;simulation&quot;: true,
+    &quot;pin&quot;: &quot;GPIO4&quot;,
+    &quot;pin_name&quot;: &quot;DHT22_DATA&quot;,
+    &quot;temperature_c&quot;: 21.7,
+    &quot;humidity_pct&quot;: 71.4
+  },
+  &quot;co&quot;: {
+    &quot;available&quot;: true,
+    &quot;simulation&quot;: true,
+    &quot;co_ppm&quot;: 1.4,
+    &quot;unit&quot;: &quot;ppm&quot;,
+    &quot;channel&quot;: &quot;virtual_co&quot;
+  },
+  &quot;co2&quot;: {
+    &quot;available&quot;: true,
+    &quot;simulation&quot;: true,
+    &quot;co2_ppm&quot;: 486.0,
+    &quot;unit&quot;: &quot;ppm&quot;,
+    &quot;channel&quot;: &quot;virtual_co2&quot;
+  },
+  &quot;firmware&quot;: {
+    &quot;device_id&quot;: &quot;AIR-001&quot;,
+    &quot;type&quot;: &quot;status&quot;,
+    &quot;online&quot;: true,
+    &quot;simulation&quot;: true,
+    &quot;firmware&quot;: &quot;virtual-esp32-firmware/1.0&quot;,
+    &quot;timestamp&quot;: 1797762160.3455937
+  },
+  &quot;message_id&quot;: &quot;bbc92282-9768-4bd8-96f4-920bff4149f5&quot;
+}</pre></div>
+</div></body></html>

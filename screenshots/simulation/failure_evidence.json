@@ -1,0 +1,303 @@
+{
+  "device_id": "AIR-005",
+  "sequence": [
+    {
+      "stage": "normal_sample",
+      "payload": {
+        "device_id": "AIR-005",
+        "name": "Green Zone",
+        "zone": "green",
+        "latitude": 28.62,
+        "longitude": 77.19,
+        "type": "data",
+        "simulation": true,
+        "scenario": "clean_air",
+        "available": false,
+        "timestamp": 1797762167.528867,
+        "iso_timestamp": "2026-12-20T10:22:47.528872+00:00",
+        "sample_interval_s": 2.0,
+        "mq135": {
+          "available": false,
+          "reason": "missing_reading",
+          "simulation": true
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 4.6,
+          "pm2_5": 6.4,
+          "pm10": 14.5,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 22.6,
+          "humidity_pct": 72.0
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 1.3,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 491.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-005",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762167.5289013
+        },
+        "message_id": "4e3f3682-d8ca-4447-8341-65652b3c6609"
+      }
+    },
+    {
+      "stage": "after_inject_failure",
+      "payload": {
+        "device_id": "AIR-005",
+        "simulation": true,
+        "online": false,
+        "timestamp": 1797762167.5289462,
+        "type": "data"
+      },
+      "health": {
+        "device_id": "AIR-005",
+        "online": false,
+        "scenario": "clean_air",
+        "uptime_s": 0.0,
+        "sensors": {
+          "MQ135": {
+            "sensor": "MQ135",
+            "status": "ok",
+            "last_value": null,
+            "missing_readings": 1,
+            "simulation": true
+          },
+          "PMS5003": {
+            "sensor": "PMS5003",
+            "status": "ok",
+            "last_value": {
+              "available": true,
+              "simulation": true,
+              "interface": "UART",
+              "rx_pin": "GPIO16",
+              "tx_pin": "GPIO17",
+              "pm1_0": 4.6,
+              "pm2_5": 6.4,
+              "pm10": 14.5,
+              "unit": "ug/m3"
+            },
+            "missing_readings": 0,
+            "simulation": true
+          },
+          "DHT22": {
+            "sensor": "DHT22",
+            "status": "failed",
+            "last_value": {
+              "available": true,
+              "simulation": true,
+              "pin": "GPIO4",
+              "pin_name": "DHT22_DATA",
+              "temperature_c": 22.6,
+              "humidity_pct": 72.0
+            },
+            "missing_readings": 0,
+            "simulation": true
+          },
+          "CO_virtual": {
+            "sensor": "CO_virtual",
+            "status": "ok",
+            "last_value": 1.3,
+            "missing_readings": 0,
+            "simulation": true
+          },
+          "CO2_virtual": {
+            "sensor": "CO2_virtual",
+            "status": "ok",
+            "last_value": 491.0,
+            "missing_readings": 0,
+            "simulation": true
+          }
+        },
+        "firmware": {
+          "version": "virtual-esp32-firmware/1.0",
+          "led_state": {
+            "green": 0,
+            "yellow": 0,
+            "red": 0
+          },
+          "buzzer": false,
+          "booted": true
+        },
+        "failures_injected": 1,
+        "simulation": true
+      }
+    },
+    {
+      "stage": "after_recovery",
+      "payload": {
+        "device_id": "AIR-005",
+        "name": "Green Zone",
+        "zone": "green",
+        "latitude": 28.62,
+        "longitude": 77.19,
+        "type": "data",
+        "simulation": true,
+        "scenario": "clean_air",
+        "available": true,
+        "timestamp": 1797762167.5290105,
+        "iso_timestamp": "2026-12-20T10:22:47.529011+00:00",
+        "sample_interval_s": 2.0,
+        "mq135": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO34",
+          "pin_name": "MQ135_AO",
+          "raw_adc": 277,
+          "gas_proxy": 40.6,
+          "aqi_proxy": 36,
+          "unit": "ppb_proxy"
+        },
+        "pms5003": {
+          "available": true,
+          "simulation": true,
+          "interface": "UART",
+          "rx_pin": "GPIO16",
+          "tx_pin": "GPIO17",
+          "pm1_0": 5.0,
+          "pm2_5": 6.5,
+          "pm10": 14.1,
+          "unit": "ug/m3"
+        },
+        "dht22": {
+          "available": true,
+          "simulation": true,
+          "pin": "GPIO4",
+          "pin_name": "DHT22_DATA",
+          "temperature_c": 22.1,
+          "humidity_pct": 72.2
+        },
+        "co": {
+          "available": true,
+          "simulation": true,
+          "co_ppm": 0.6,
+          "unit": "ppm",
+          "channel": "virtual_co"
+        },
+        "co2": {
+          "available": true,
+          "simulation": true,
+          "co2_ppm": 402.0,
+          "unit": "ppm",
+          "channel": "virtual_co2"
+        },
+        "firmware": {
+          "device_id": "AIR-005",
+          "type": "status",
+          "online": true,
+          "simulation": true,
+          "firmware": "virtual-esp32-firmware/1.0",
+          "timestamp": 1797762167.5290182
+        },
+        "message_id": "9456a8f9-b39a-4c5d-afaa-9ec390e5e6f3"
+      },
+      "health": {
+        "device_id": "AIR-005",
+        "online": true,
+        "scenario": "clean_air",
+        "uptime_s": 0.0,
+        "sensors": {
+          "MQ135": {
+            "sensor": "MQ135",
+            "status": "ok",
+            "last_value": 40.6,
+            "missing_readings": 1,
+            "simulation": true
+          },
+          "PMS5003": {
+            "sensor": "PMS5003",
+            "status": "ok",
+            "last_value": {
+              "available": true,
+              "simulation": true,
+              "interface": "UART",
+              "rx_pin": "GPIO16",
+              "tx_pin": "GPIO17",
+              "pm1_0": 5.0,
+              "pm2_5": 6.5,
+              "pm10": 14.1,
+              "unit": "ug/m3"
+            },
+            "missing_readings": 0,
+            "simulation": true
+          },
+          "DHT22": {
+            "sensor": "DHT22",
+            "status": "ok",
+            "last_value": {
+              "available": true,
+              "simulation": true,
+              "pin": "GPIO4",
+              "pin_name": "DHT22_DATA",
+              "temperature_c": 22.1,
+              "humidity_pct": 72.2
+            },
+            "missing_readings": 0,
+            "simulation": true
+          },
+          "CO_virtual": {
+            "sensor": "CO_virtual",
+            "status": "ok",
+            "last_value": 0.6,
+            "missing_readings": 0,
+            "simulation": true
+          },
+          "CO2_virtual": {
+            "sensor": "CO2_virtual",
+            "status": "ok",
+            "last_value": 402.0,
+            "missing_readings": 0,
+            "simulation": true
+          }
+        },
+        "firmware": {
+          "version": "virtual-esp32-firmware/1.0",
+          "led_state": {
+            "green": 0,
+            "yellow": 0,
+            "red": 0
+          },
+          "buzzer": false,
+          "booted": true
+        },
+        "failures_injected": 1,
+        "simulation": true
+      }
+    }
+  ],
+  "firmware_logs": [
+    "[BOOT] AIR-005 virtual ESP32 firmware starting",
+    "[BOOT] Initialising virtual ADC (12-bit, GPIO34)",
+    "[BOOT] Initialising UART2 9600 baud (GPIO16/17) for PMS5003",
+    "[BOOT] Initialising DHT22 on GPIO4",
+    "[BOOT] MQTT client connecting to broker",
+    "[BOOT] Virtual firmware ready - all peripherals simulated",
+    "[FAULT] injected failure on DHT22Sensor",
+    "[RECOVERY] node back online"
+  ],
+  "note": "Real output of simulation/virtual_esp32/node.py \u2014 simulated hardware behaviour, not physical measurements."
+}

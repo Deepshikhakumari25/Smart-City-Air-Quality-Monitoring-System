@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+body{margin:0;background:#0b1220;color:#e2e8f0;font-family:'Segoe UI',system-ui,sans-serif;padding:28px}
+h1{font-size:22px;color:#34d399;margin:0 0 4px}
+.sub{color:#94a3b8;font-size:13px;margin-bottom:18px}
+.card{background:#111a2e;border:1px solid #1e293b;border-radius:12px;padding:16px;margin-bottom:14px}
+.tag{display:inline-block;background:#064e3b;color:#6ee7b7;border:1px solid #065f46;border-radius:999px;padding:2px 10px;font-size:11px;font-family:monospace;margin:2px}
+pre{background:#0a0f1e;border:1px solid #1e293b;border-radius:8px;padding:12px;font-size:11px;overflow:auto;max-height:420px;color:#a5f3fc}
+table{border-collapse:collapse;width:100%;font-size:12px}
+td,th{padding:6px 8px;border-bottom:1px solid #1e293b;text-align:left}
+th{color:#94a3b8;font-weight:600}
+.ok{color:#34d399}.bad{color:#f87171}.warn{color:#fbbf24}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+</style></head><body>
+<h1>Sensor Failure &amp; Recovery — Simulator Evidence</h1><div class="sub">inject_failure() → offline payload → recover() → healthy sample (AIR-005)</div>
+
+<div class="card"><b>Sensor failure &amp; recovery — real simulator output</b><br>
+Real output of simulation/virtual_esp32/node.py — simulated hardware behaviour, not physical measurements.</div>
+<div class="grid">
+<div class="card"><b>normal_sample</b><br>
+Payload <code>online=n/a</code> ·
+<code>available=False</code> ·
+<code>simulation=True</code><br>
+<table><tr><th>Sensor</th><th>Status</th></tr></table>
+
+</div>
+<div class="card"><b>after_inject_failure</b><br>
+Payload <code>online=False</code> ·
+<code>available=n/a</code> ·
+<code>simulation=True</code><br>
+<table><tr><th>Sensor</th><th>Status</th></tr><tr><td>MQ135</td><td class='ok'>ok</td></tr><tr><td>PMS5003</td><td class='ok'>ok</td></tr><tr><td>DHT22</td><td class='bad'>failed</td></tr><tr><td>CO_virtual</td><td class='ok'>ok</td></tr><tr><td>CO2_virtual</td><td class='ok'>ok</td></tr></table>
+<pre>{
+  &quot;device_id&quot;: &quot;AIR-005&quot;,
+  &quot;simulation&quot;: true,
+  &quot;online&quot;: false,
+  &quot;type&quot;: &quot;data&quot;
+}</pre>
+</div>
+<div class="card"><b>after_recovery</b><br>
+Payload <code>online=n/a</code> ·
+<code>available=True</code> ·
+<code>simulation=True</code><br>
+<table><tr><th>Sensor</th><th>Status</th></tr><tr><td>MQ135</td><td class='ok'>ok</td></tr><tr><td>PMS5003</td><td class='ok'>ok</td></tr><tr><td>DHT22</td><td class='ok'>ok</td></tr><tr><td>CO_virtual</td><td class='ok'>ok</td></tr><tr><td>CO2_virtual</td><td class='ok'>ok</td></tr></table>
+<pre>{
+  &quot;device_id&quot;: &quot;AIR-005&quot;,
+  &quot;type&quot;: &quot;data&quot;,
+  &quot;simulation&quot;: true,
+  &quot;available&quot;: true
+}</pre>
+</div></div>
+<div class="card"><b>Virtual firmware log</b><pre>[BOOT] AIR-005 virtual ESP32 firmware starting
+[BOOT] Initialising virtual ADC (12-bit, GPIO34)
+[BOOT] Initialising UART2 9600 baud (GPIO16/17) for PMS5003
+[BOOT] Initialising DHT22 on GPIO4
+[BOOT] MQTT client connecting to broker
+[BOOT] Virtual firmware ready - all peripherals simulated
+[FAULT] injected failure on DHT22Sensor
+[RECOVERY] node back online</pre></div></body></html>

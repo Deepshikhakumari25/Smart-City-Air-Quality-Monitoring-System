@@ -98,5 +98,68 @@ Payload <code>online={p.get('online','n/a')}</code> ·
     print("wrote", out)
 
 
+def build_sim():
+    """Pin map + scenarios + LED/buzzer evidence from real API/simulator data."""
+    with open(os.path.join(SIM, "circuit_api.json"), encoding="utf-8") as f:
+        circuit = json.load(f)
+    with open(os.path.join(SIM, "devices_api.json"), encoding="utf-8") as f:
+        devices = json.load(f)["devices"]
+    with open(os.path.join(SIM, "scenarios_api.json"), encoding="utf-8") as f:
+        scenarios = json.load(f)
+
+    # --- pin map card ---
+    pin_rows = "".join(
+        f"<tr><td class='ok'>{html.escape(k)}</td><td>GPIO{v['gpio']}</td>"
+        f"<td>{html.escape(v['mode'])}</td><td>{html.escape(v['direction'])}</td></tr>"
+        for k, v in circuit["pin_map"].items())
+    comp_rows = "".join(
+        f"<tr><td>{html.escape(c['name'])}</td><td>{html.escape(c['type'])}</td></tr>"
+        for c in circuit["components"])
+    pin_card = f"""
+<div class="card" id="pinmap"><b>Virtual ESP32 pin mapping — /api/circuit (live)</b>
+<table><tr><th>Signal</th><th>GPIO</th><th>Mode</th><th>Dir</th></tr>{pin_rows}</table>
+<br><b>Components:</b> {html.escape(', '.join(c['name'] for c in circuit['components']))}</div>"""
+
+    # --- scenarios card ---
+    node_map = scenarios.pop("_node_scenarios")
+    scen_rows = "".join(
+        f"<tr><td class='ok'>{html.escape(k)}</td><td>{s['description']}</td>"
+        f"<td>PM2.5 ×{s['pm25_mult']}</td><td>gas ×{s['gas_mult']}</td>"
+        f"<td>CO ×{s['co_mult']}</td><td>CO2 ×{s['co2_mult']}</td></tr>"
+        for k, s in scenarios.items())
+    live_rows = "".join(
+        f"<tr><td>{d['device_id']}</td><td>{html.escape(d.get('zone') or '')}</td>"
+        f"<td class='ok'>{html.escape(d.get('scenario') or '—')}</td></tr>"
+        for d in devices)
+    scen_card = f"""
+<div class="card" id="scenarios"><b>Pollution scenarios — simulation/scenarios.py</b>
+<table><tr><th>Scenario</th><th>Description</th><th>PM2.5</th><th>Gas</th><th>CO</th><th>CO2</th></tr>{scen_rows}</table>
+<br><b>Live per-node scenario (from /api/devices)</b>
+<table><tr><th>Node</th><th>Zone</th><th>Scenario</th></tr>{live_rows}</table></div>"""
+
+    # --- LED/buzzer card ---
+    act_rows = "".join(
+        f"<tr><td>{d['device_id']}</td>"
+        f"<td>{'<span class=ok>ONLINE</span>' if d['online'] else '<span class=bad>OFFLINE</span>'}</td>"
+        f"<td class='warn'>{html.escape(d.get('led_state') or '{}')}</td>"
+        f"<td class='{'bad' if d.get('buzzer') else ''}'>{'BEEPING' if d.get('buzzer') else 'off'}</td>"
+        f"<td>{html.escape(d.get('firmware_version') or '')}</td></tr>"
+        for d in devices)
+    act_card = f"""
+<div class="card" id="actuators"><b>Virtual RGB LED &amp; buzzer state — /api/devices (live)</b>
+<table><tr><th>Node</th><th>Status</th><th>LED state (GPIO25/26/27)</th><th>Buzzer (GPIO18)</th><th>Firmware</th></tr>{act_rows}</table>
+<br><span class="sub" style="font-size:11px">Actuator state is driven by the alert engine:
+Normal → green idle, Moderate → yellow, High → red blink, Critical → red + buzzer.</span></div>"""
+
+    body = pin_card + scen_card + act_card
+    out = os.path.join(SIM, "evidence-sim.html")
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(page("Virtual ESP32 — Pin Map, Scenarios & Actuators",
+                     "Real data: /api/circuit + /api/devices + simulation/scenarios.py",
+                     body))
+    print("wrote", out)
+
+
 build_mqtt()
 build_failure()
+build_sim()

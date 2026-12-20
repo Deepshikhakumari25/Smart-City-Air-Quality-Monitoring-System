@@ -47,11 +47,17 @@
 ## Phase 11 — Multi-node ✅
 - 5 nodes over MQTT → central backend → map, comparisons, health, citizen dashboard.
 
-## Phase 12 — Testing (in progress)
-- pytest suite + Playwright smoke test planned.
+## Phase 12 — Testing ✅
+- 38 pytest unit/API tests + 6 Playwright E2E tests — **44 passed**.
+- Playwright uses installed Edge channel (Chromium blocked by App Control).
 
-## Phase 13 — Documentation (in progress)
-- docs/ files being written.
+## Phase 13 — Documentation ✅
+- All 16 docs files + README written.
 
-## Phase 14 — Verification (in progress)
-- Backend verified live: MQTT→DB→API→alerts→citizen summary all returning data.
+## Phase 14 — Verification ✅
+- Backend + embedded MQTT broker + simulator + built frontend verified live.
+- ML trained on 601 simulated readings (PM2.5 MAE 0.512, PM10 MAE 0.247).
+- 15 real screenshots captured; SPA fallback verified; git repo initialized
+  and Part 1 committed. See docs/part-1-completion-report.md.
+
+**PART 1 COMPLETE — stopping before GitHub publishing / social graphics (Part 2).**
